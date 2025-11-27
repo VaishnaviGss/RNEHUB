@@ -1,4 +1,5 @@
 export type RootStackParamList = {
   Home: undefined;
-  Tabs: undefined;
+  Tabs: { userId: number };
+  Tasks: undefined;
 };

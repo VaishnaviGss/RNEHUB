@@ -6,7 +6,8 @@ import HomeScreen from "../screens/HomeScreen";
 import HomeScreen2 from "../screens/Tab/HomeScreen";
 import { createNativeBottomTabNavigator } from "@react-navigation/bottom-tabs/unstable";
 import { RootStackParamList } from "../types/navigation";
-const Stack = createNativeStackNavigator();
+import BackgroundTaskScreen from "../tasks/TestTask";
+const Stack = createNativeStackNavigator<RootStackParamList>();
 const Tab = createNativeBottomTabNavigator();
 const TabLayout = () => {
   return (
@@ -20,6 +21,7 @@ const AppNavigator = () => {
     <NavigationContainer>
       <Stack.Navigator>
         <Stack.Screen name="Home" component={HomeScreen} />
+        <Stack.Screen name="Tasks" component={BackgroundTaskScreen} />
         <Stack.Screen name="Tabs" component={TabLayout} />
       </Stack.Navigator>
     </NavigationContainer>
