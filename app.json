@@ -27,6 +27,6 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "plugins": ["expo-font", "expo-background-task"]
+    "plugins": ["expo-font"]
   }
 }
